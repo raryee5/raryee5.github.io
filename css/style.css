@@ -351,12 +351,6 @@ img { max-width: 100%; display: block; }
   letter-spacing: -.04em;
   margin-bottom: .35rem;
 }
-.grad {
-  background: linear-gradient(110deg, var(--accent) 10%, var(--accent-2) 90%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
 .hero-role {
   font-family: var(--font-mono);
   font-size: clamp(.84rem, 2.2vw, 1rem);
