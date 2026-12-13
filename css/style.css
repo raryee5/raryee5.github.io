@@ -366,8 +366,9 @@ img { max-width: 100%; display: block; }
 }
 .hero-role b { color: var(--text); font-weight: 500; }
 .hero-pitch {
-  font-size: clamp(1rem, 2.2vw, 1.14rem);
-  max-width: 62ch;
+  font-size: clamp(1rem, 2.2vw, 1.08rem);
+  /* Long intro: keep the measure narrow so it stays left of the helix. */
+  max-width: 54ch;
   margin-bottom: 2.1rem;
 }
 .hero-cta { display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: 2.4rem; }
@@ -938,6 +939,9 @@ img { max-width: 100%; display: block; }
   background: linear-gradient(var(--accent), transparent);
   animation: cue 2.2s var(--ease) infinite;
 }
+/* The hero fills the screen on anything shorter than this, and the cue
+   would land on the meta row. The scene dots already signal "more below". */
+@media (max-height: 1000px) { .scroll-cue { display: none; } }
 @keyframes cue {
   0%   { transform: scaleY(0); transform-origin: top; opacity: 0; }
   40%  { transform: scaleY(1); transform-origin: top; opacity: 1; }
