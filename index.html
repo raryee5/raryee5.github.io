@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Randy Aryee — Protein Engineer | AI-Guided Design &amp; Biotherapeutics</title>
+<meta name="description" content="Randy Aryee is a PhD candidate in Chemical and Biological Engineering at Iowa State University working across protein and enzyme engineering, computational protein design and biopharmaceutical R&amp;D. Open to postdoctoral and industry scientist roles.">
+<meta name="author" content="Randy Aryee">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Randy Aryee — Protein Engineer">
+<meta property="og:description" content="Protein &amp; enzyme engineering, computational protein design and biopharmaceutical R&amp;D. Open to postdoctoral and industry scientist roles.">
+<meta property="og:image" content="assets/og-image.svg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+<script>
+  // Set the theme before first paint so there is no flash of the wrong colours.
+  (function () {
+    try {
+      var saved = localStorage.getItem('theme');
+      var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', saved || (prefersDark ? 'dark' : 'light'));
+    } catch (e) {}
+  })();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Randy Aryee",
+  "jobTitle": "Doctoral Candidate, Chemical and Biological Engineering",
+  "description": "Protein engineer working on AI-guided protein design, structure-based drug discovery and engineered live biotherapeutics.",
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "Iowa State University" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "University for Development Studies" },
+  "email": "mailto:randyaryee5@gmail.com",
+  "knowsAbout": ["Protein Engineering","Enzyme Engineering","Computational Protein Design","De Novo Protein Design","Recombinant Protein Expression","Protein Purification","Bioanalytical Assay Development","Machine Learning","Synthetic Biology","Molecular Dynamics","Biologics","Biopharmaceutical Research"],
+  "seeks": "Postdoctoral positions and industry scientist roles in protein engineering and biopharmaceutical R&D",
+  "sameAs": [
+    "https://scholar.google.com/citations?user=w5K62CoAAAAJ&hl=en",
+    "https://www.linkedin.com/in/randy-aryee-074a88114/"
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="scroll-progress" aria-hidden="true"><span id="progress-bar"></span></div>
+
+<nav class="scene-dots" id="scene-dots" aria-label="Scenes">
+  <a href="#top"          data-label="Intro"        aria-label="Intro"></a>
+  <a href="#about"        data-label="About"        aria-label="About"></a>
+  <a href="#research"     data-label="Research"     aria-label="Research"></a>
+  <a href="#structure"    data-label="Structure"    aria-label="Structure"></a>
+  <a href="#experience"   data-label="Experience"   aria-label="Experience"></a>
+  <a href="#publications" data-label="Publications" aria-label="Publications"></a>
+  <a href="#talks"        data-label="Talks"        aria-label="Talks"></a>
+  <a href="#skills"       data-label="Skills"       aria-label="Skills"></a>
+  <a href="#contact"      data-label="Contact"      aria-label="Contact"></a>
+</nav>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">RA</span>
+      <span class="logo-text">Randy Aryee<small>Protein Engineering</small></span>
+    </a>
+
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#publications">Publications</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a class="btn btn-ghost btn-sm nav-cv" href="assets/Randy_Aryee_CV.pdf" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        CV
+      </a>
+      <button class="icon-btn" id="theme-btn" aria-label="Toggle colour theme" title="Toggle theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="hero scene" id="top">
+  <canvas id="hero-canvas" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="hero-inner">
+      <span class="status-pill reveal"><span class="dot"></span> Open to postdoctoral &amp; industry scientist roles &middot; PhD expected May 2027</span>
+
+      <h1 class="reveal">Randy <span class="grad">Aryee</span></h1>
+
+      <p class="hero-role reveal">
+        <b>Protein &amp; Enzyme Engineering</b> &nbsp;/&nbsp; Computational Protein Design &nbsp;/&nbsp; Biopharmaceutical R&amp;D
+      </p>
+
+      <p class="hero-pitch reveal">
+        I design and test proteins at the interface of computation and the bench &mdash; pairing
+        RFdiffusion, ProteinMPNN, AlphaFold and protein language models with cloning, recombinant
+        expression, purification and quantitative assays, so a predicted design becomes a
+        characterised molecule.
+      </p>
+
+      <div class="hero-cta reveal">
+        <a class="btn btn-primary" href="assets/Randy_Aryee_CV.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Academic CV
+        </a>
+        <a class="btn btn-ghost" href="assets/Randy_Aryee_Industry_Resume.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Industry r&eacute;sum&eacute;
+        </a>
+        <a class="btn btn-ghost" href="#contact">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          Get in touch
+        </a>
+      </div>
+
+      <dl class="hero-meta reveal">
+        <div><dt>Institution</dt><dd>Iowa State University</dd></div>
+        <div><dt>Department</dt><dd>Chemical &amp; Biological Eng.</dd></div>
+        <div><dt>Recent</dt><dd>BioMarin Pharmaceutical</dd></div>
+        <div><dt>Based in</dt><dd>Ames, Iowa, USA</dd></div>
+      </dl>
+    </div>
+  </div>
+  <span class="scroll-cue" aria-hidden="true">Scroll<i></i></span>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="scene alt">
+  <div class="wrap">
+    <div class="about-grid">
+
+      <figure class="portrait reveal">
+        <img src="assets/headshot.jpg" alt="Portrait of Randy Aryee" width="800" height="1000">
+        <figcaption>Randy Aryee &middot; Ames, IA</figcaption>
+      </figure>
+
+      <div class="about-body reveal">
+        <div class="sec-head">
+          <span class="eyebrow">About</span>
+          <h2>Bridging computational design and the wet lab</h2>
+        </div>
+
+        <p>
+          I am a doctoral candidate in Chemical and Biological Engineering at Iowa State University,
+          advised by <strong>Thomas J. Mansell</strong> and <strong>Ratul Chowdhury</strong>. My work
+          integrates computational protein design, structural biophysics, molecular simulation and deep
+          learning with hands-on synthetic biology and protein engineering.
+        </p>
+        <p>
+          Across five interdisciplinary projects I have engineered live biotherapeutics, characterised a
+          PCSK9-targeting nanobody, and built AI-guided workflows that prioritise enzyme and inhibitor
+          candidates before they reach the bench. A 2026 internship at
+          <strong>BioMarin Pharmaceutical</strong> extended that work into rare-disease therapeutics,
+          mammalian cell culture and quantitative bioanalytics.
+        </p>
+        <p>
+          I am looking for both <strong>postdoctoral positions</strong> and
+          <strong>industry scientist roles</strong> in protein and enzyme engineering,
+          biologics and therapeutic protein research &mdash; anywhere computational design and
+          experimental validation are run as one loop.
+        </p>
+
+        <div class="stats">
+          <div class="stat"><b>5</b><span>Research projects led</span></div>
+          <div class="stat"><b>7</b><span>Publications &amp; manuscripts</span></div>
+          <div class="stat"><b>4</b><span>Undergraduates mentored</span></div>
+          <div class="stat"><b>4</b><span>Invited talks &amp; seminars</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= RESEARCH ================= -->
+<section id="research" class="scene">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Research</span>
+      <h2>Four threads, one design&ndash;build&ndash;test&ndash;learn loop</h2>
+      <p>Each project pairs a computational hypothesis with the experiment that tests it.</p>
+    </div>
+
+    <div class="cards">
+
+      <article class="card reveal">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3c0 5 14 5 14 9s-14 4-14 9"/><path d="M19 3c0 5-14 5-14 9s14 4 14 9"/><path d="M7 7h10M7 17h10"/></svg>
+        </div>
+        <h3>Computational &amp; Experimental Protein Engineering</h3>
+        <p>
+          Protein language models, structure prediction and inverse folding narrow a sequence space;
+          recombinant expression, purification and enzymatic assays decide what actually works &mdash;
+          including a PCSK9-targeting nanobody (V<sub>H</sub>H).
+        </p>
+        <div class="tags">
+          <span class="tag">Protein language models</span>
+          <span class="tag">Inverse folding</span>
+          <span class="tag">Gibson / Golden Gate</span>
+          <span class="tag">Site-directed mutagenesis</span>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18M3.6 9h16.8M3.6 15h16.8"/></svg>
+        </div>
+        <h3>Engineering Live Biotherapeutics</h3>
+        <p>
+          Engineering <em>Escherichia coli</em> Nissle 1917 to use selected prebiotics &mdash; including
+          human milk oligosaccharide metabolism via secreted lacto-N-biosidase &mdash; and building
+          prebiotic-responsive strains that release antimicrobial peptides on cue.
+        </p>
+        <div class="tags">
+          <span class="tag">E. coli Nissle 1917</span>
+          <span class="tag">HMO metabolism</span>
+          <span class="tag">Enzyme secretion</span>
+          <span class="tag">Pathway engineering</span>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.4"/><circle cx="18" cy="7" r="2.4"/><circle cx="12" cy="17" r="2.4"/><path d="M7.9 7.6 10.6 15M16.6 9.1 13.6 15.4M8.3 5.6l7.3.9"/></svg>
+        </div>
+        <h3>AI/ML-Guided Inhibitor Discovery</h3>
+        <p>
+          Targeting methyl-coenzyme M reductase and its F430 cofactor to curb enteric methane:
+          docking, molecular dynamics, ChemBERTa embeddings and contrastive learning rank candidates,
+          then methane measurements test them.
+        </p>
+        <div class="tags">
+          <span class="tag">MCR / F430</span>
+          <span class="tag">Molecular docking</span>
+          <span class="tag">ChemBERTa</span>
+          <span class="tag">Graph neural networks</span>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v6.2L4.3 18A2 2 0 0 0 6 21h12a2 2 0 0 0 1.7-3L15 9.2V3"/><path d="M8 3h8M7.5 14h9"/></svg>
+        </div>
+        <h3>Therapeutic Protein Characterization</h3>
+        <p>
+          Rare-disease programmes at BioMarin: CHO and HEK293T expression, plus ELISA, BLI, ddPCR,
+          flow cytometry and Jess Western workflows developed to defensible acceptance criteria on
+          automated liquid handling.
+        </p>
+        <div class="tags">
+          <span class="tag">TurboCHO / HEK293T</span>
+          <span class="tag">ELISA &amp; BLI</span>
+          <span class="tag">ddPCR</span>
+          <span class="tag">Assay development</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= STRUCTURE ================= -->
+<section id="structure" class="scene alt" data-nav="#research">
+  <div class="wrap structure-scene">
+
+    <div class="sec-head reveal">
+      <span class="eyebrow">Structure</span>
+      <h2>Every design starts as a fold</h2>
+      <p>A protein's shape is where sequence becomes function &mdash; and where a
+         model's prediction either holds up at the bench or does not.</p>
+    </div>
+
+    <figure class="structure-fig reveal">
+      <div class="structure-stage">
+        <!-- Video, not GIF: the source GIF was 15 MB, this is ~540 KB and can
+             be paused for visitors who ask for reduced motion. -->
+        <video poster="assets/structure-poster.jpg" width="640" height="640"
+               autoplay loop muted playsinline preload="metadata"
+               aria-label="Rotating ribbon model of a protein structure, coloured from N- to C-terminus">
+          <source src="assets/structure.webm" type="video/webm">
+          <source src="assets/structure.mp4" type="video/mp4">
+          <img src="assets/structure-poster.jpg" alt="Ribbon model of a protein structure"
+               width="640" height="640">
+        </video>
+      </div>
+      <figcaption class="structure-cap">Ribbon model &middot; coloured N &rarr; C terminus</figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience" class="scene">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Experience</span>
+      <h2>Research &amp; industry</h2>
+    </div>
+
+    <div class="timeline">
+
+      <article class="tl-item reveal">
+        <div class="tl-head">
+          <h3>Graduate Research Assistant</h3>
+          <span class="tl-date">Jan 2023 &mdash; May 2027</span>
+        </div>
+        <div class="tl-org">Chemical &amp; Biological Engineering, Iowa State University</div>
+        <p class="tl-focus">AI-guided protein engineering, structure-based drug discovery, synthetic biology and live biotherapeutics</p>
+        <ul class="tl-list">
+          <li>Build AI- and structure-guided design workflows with RFdiffusion, ProteinMPNN, AlphaFold, ESM-2 and ProGen2, plus docking and molecular dynamics, to prioritise variants before they reach the bench.</li>
+          <li>Construct expression systems by Gibson, Golden Gate, restriction cloning and site-directed mutagenesis; express and purify by Ni-NTA, ion-exchange and size-exclusion chromatography on &Auml;KTA/FPLC.</li>
+          <li>Develop quantitative biochemical and plate-based assays for enzyme activity, kinetics, substrate specificity and structure&ndash;function relationships.</li>
+          <li>Engineer microbial systems &mdash; <em>E. coli</em> BL21(DE3) and Nissle 1917, <em>S. cerevisiae</em> &mdash; and run cell-free expression for bacteriophage production with soft-agar plaque assays.</li>
+          <li>Led five interdisciplinary projects and mentored four undergraduate researchers in experimental design, data analysis and scientific communication.</li>
+        </ul>
+      </article>
+
+      <article class="tl-item reveal">
+        <div class="tl-head">
+          <h3>Enzyme &amp; Metabolic Research Intern</h3>
+          <span class="tl-date">Jun 2026 &mdash; Sept 2026</span>
+        </div>
+        <div class="tl-org">BioMarin Pharmaceutical Inc., San Rafael, CA</div>
+        <p class="tl-focus">AI-enabled therapeutic enzyme engineering, protein expression and bioanalytical research for rare metabolic diseases</p>
+        <ul class="tl-list">
+          <li>Expressed recombinant therapeutic proteins on the TurboCHO system with aseptic mammalian culture and transfection, linking upstream production to downstream characterisation.</li>
+          <li>Characterised binding with Bio-Layer Interferometry, and cellular and expression outcomes by flow cytometry and antibody staining.</li>
+          <li>Designed high-throughput ELISA workflows and set assay acceptance criteria, improving robustness and reproducibility; ran Jess Western and ddPCR on Hamilton automated liquid handling.</li>
+          <li>Built an AI-assisted enzyme-engineering workflow predicting K<sub>m</sub>, k<sub>cat</sub> and catalytic efficiency to prioritise candidates for experimental evaluation.</li>
+          <li>Collaborated across protein engineering, molecular biology, bioanalytics and computational teams, and presented findings with recommended next steps.</li>
+        </ul>
+      </article>
+
+      <article class="tl-item reveal">
+        <div class="tl-head">
+          <h3>Research Assistant</h3>
+          <span class="tl-date">Aug 2016 &mdash; May 2020</span>
+        </div>
+        <div class="tl-org">Department of Biosciences, University for Development Studies, Ghana</div>
+        <p class="tl-focus">Molecular biology, immunology and infectious disease</p>
+        <ul class="tl-list">
+          <li>Investigated livestock-associated parasites and zoonotic disease using PCR-based identification, sequencing and genetic-diversity analysis.</li>
+          <li>Worked within the German Research Foundation (DFG) CESSARi consortium studying zoonoses in Sub-Saharan Africa.</li>
+          <li>Supported experimental planning, data interpretation and manuscript development.</li>
+        </ul>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= PUBLICATIONS ================= -->
+<section id="publications" class="scene alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Publications</span>
+      <h2>Papers, preprints &amp; manuscripts</h2>
+      <p>A full list is available on <a href="https://scholar.google.com/citations?user=w5K62CoAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
+    </div>
+
+    <div class="pub-group reveal">
+      <h3>Peer-reviewed</h3>
+
+      <article class="pub">
+        <div class="pub-year">2026</div>
+        <div class="pub-body">
+          <h4>CatRange enables robust prediction of enzyme variant kinetic regimes</h4>
+          <p class="pub-authors">Sajeevan, K. A., <em>et al.</em>, including <span class="me">Aryee, R.</span></p>
+          <div class="pub-foot">
+            <span class="badge">PNAS Nexus</span>
+            <a class="pub-link" href="https://doi.org/10.1093/pnasnexus/pgag309" target="_blank" rel="noopener">10.1093/pnasnexus/pgag309 &nearr;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pub">
+        <div class="pub-year">2022</div>
+        <div class="pub-body">
+          <h4>Prevalence and molecular characteristics of <em>Taenia hydatigena</em> in goats and sheep from Ghana</h4>
+          <p class="pub-authors">Addy, F., Adu-Bonsu, G., Dickson, A. E., Dankwa, D., <span class="me">Aryee, R.</span>, Dufailu, O., Romig, T., &amp; Wassermann, M.</p>
+          <div class="pub-foot">
+            <span class="badge">Vet. Parasitology: Regional Studies</span>
+            <a class="pub-link" href="https://doi.org/10.1016/j.vprsr.2022.100711" target="_blank" rel="noopener">10.1016/j.vprsr.2022.100711 &nearr;</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="pub-group reveal">
+      <h3>Preprints &amp; manuscripts</h3>
+
+      <article class="pub">
+        <div class="pub-year">2026</div>
+        <div class="pub-body">
+          <h4>Structural and metabolic characterization of candidate methanogenesis inhibitors reveals the need for multi-scale assessment</h4>
+          <p class="pub-authors"><span class="me">Aryee, R.</span>, <em>et al.</em></p>
+          <div class="pub-foot">
+            <span class="badge grey">Under review &middot; Communications Biology (Nature Portfolio)</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="pub">
+        <div class="pub-year">2026</div>
+        <div class="pub-body">
+          <h4>Structural and metabolic characterization of Ni(I)-inhibitors provide a robust anti-methanogenicity scoring system</h4>
+          <p class="pub-authors"><span class="me">Aryee, R.</span>, <em>et al.</em></p>
+          <div class="pub-foot">
+            <span class="badge v2">Preprint &middot; bioRxiv</span>
+            <a class="pub-link" href="https://doi.org/10.64898/2026.02.25.708075" target="_blank" rel="noopener">10.64898/2026.02.25.708075 &nearr;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pub">
+        <div class="pub-year">2024</div>
+        <div class="pub-body">
+          <h4>Exploring putative enteric methanogenesis inhibitors using molecular simulations and a graph neural network</h4>
+          <p class="pub-authors"><span class="me">Aryee, R.</span>, Mohammed, N. S., Dey, S., Arunraj, B., Nadendla, S., Sajeevan, K. A., Beck, M. R., Frazier, A. N., Koziel, J. A., Mansell, T. J., &amp; Chowdhury, R.</p>
+          <div class="pub-foot">
+            <span class="badge v2">Preprint &middot; bioRxiv</span>
+            <a class="pub-link" href="https://doi.org/10.1101/2024.09.16.613350" target="_blank" rel="noopener">10.1101/2024.09.16.613350 &nearr;</a>
+            <a class="pub-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11429904/" target="_blank" rel="noopener">PMC11429904 &nearr;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pub">
+        <div class="pub-year">&mdash;</div>
+        <div class="pub-body">
+          <h4>Engineering <em>Escherichia coli</em> Nissle 1917 for efficient human milk oligosaccharide utilization through extracellular lacto-N-biosidase secretion and metabolic engineering</h4>
+          <p class="pub-authors"><span class="me">Aryee, R.</span>, <em>et al.</em></p>
+          <div class="pub-foot"><span class="badge grey">In preparation</span></div>
+        </div>
+      </article>
+
+      <article class="pub">
+        <div class="pub-year">&mdash;</div>
+        <div class="pub-body">
+          <h4>Engineering prebiotic-responsive <em>Escherichia coli</em> Nissle 1917 for controlled secretion of antimicrobial peptides against enteric pathogens</h4>
+          <p class="pub-authors"><span class="me">Aryee, R.</span>, <em>et al.</em></p>
+          <div class="pub-foot"><span class="badge grey">In preparation</span></div>
+        </div>
+      </article>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= TALKS ================= -->
+<section id="talks" class="scene" data-nav="#publications">
+  <div class="wrap">
+    <div class="two-col">
+
+      <div class="reveal">
+        <div class="sec-head">
+          <span class="eyebrow">Selected talks</span>
+          <h2>Presentations</h2>
+        </div>
+
+        <div class="talk">
+          <div class="talk-year">2026</div>
+          <div>
+            <p>Prebiotic-responsive genetic programming of <em>E. coli</em> Nissle 1917 for controlled secretion of antimicrobial peptides</p>
+            <span>AIChE Annual Meeting &middot; Minneapolis, MN</span>
+          </div>
+        </div>
+
+        <div class="talk">
+          <div class="talk-year">2026</div>
+          <div>
+            <p>Integrating experimental enzyme engineering and AI-guided protein design for biocatalyst discovery</p>
+            <span>Amgen &middot; Research Seminar</span>
+          </div>
+        </div>
+
+        <div class="talk">
+          <div class="talk-year">2026</div>
+          <div>
+            <p>From measurement to design: optimization of bioanalytical assays and therapeutic research</p>
+            <span>BioMarin Pharmaceutical Inc.</span>
+          </div>
+        </div>
+
+        <div class="talk">
+          <div class="talk-year">2024</div>
+          <div>
+            <p>Short talk</p>
+            <span>Central USA Synthetic Biology Conference</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <div class="panel" style="margin-bottom:1rem">
+          <h3>Education</h3>
+          <div class="talk" style="padding-top:0">
+            <div>
+              <p>PhD, Chemical &amp; Biological Engineering</p>
+              <span>Iowa State University &middot; 2023&ndash;2027 (expected May 2027)</span>
+            </div>
+          </div>
+          <div class="talk">
+            <div>
+              <p>BS, Biotechnology &amp; Molecular Biology</p>
+              <span>University for Development Studies, Ghana &middot; First Class Honours</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Memberships</h3>
+          <div class="pills">
+            <span class="pill">Translational AI Center (TrAC)</span>
+            <span class="pill">Nanovaccine Institute</span>
+            <span class="pill">AIChE</span>
+            <span class="pill">American Chemical Society</span>
+            <span class="pill">Biotechnology Students Association of Ghana</span>
+            <span class="pill">Intl. Association of Agriculture &amp; Related Sciences</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="scene alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Capabilities</span>
+      <h2>Research areas &amp; technical skills</h2>
+    </div>
+
+    <div class="skill-grid">
+
+      <div class="skill-card reveal">
+        <h3>Protein &amp; Enzyme Engineering</h3>
+        <div class="tags">
+          <span class="tag">De novo protein design</span><span class="tag">Structure-guided engineering</span>
+          <span class="tag">Enzyme kinetics</span><span class="tag">Catalytic characterization</span>
+          <span class="tag">Structure&ndash;function analysis</span><span class="tag">Protein&ndash;protein interactions</span>
+          <span class="tag">Design&ndash;Build&ndash;Test&ndash;Learn</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3>AI / ML &amp; Computational Design</h3>
+        <div class="tags">
+          <span class="tag">RFdiffusion</span><span class="tag">ProteinMPNN</span><span class="tag">AlphaFold</span>
+          <span class="tag">ESM-2</span><span class="tag">ProGen2</span>
+          <span class="tag">Molecular docking</span><span class="tag">GROMACS</span><span class="tag">AmberTools</span>
+          <span class="tag">Graph neural networks</span><span class="tag">Cheminformatics</span>
+          <span class="tag">HPC / SLURM</span><span class="tag">GPU workflows</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3>Expression Systems</h3>
+        <div class="tags">
+          <span class="tag">TurboCHO / CHO</span><span class="tag">HEK293T</span>
+          <span class="tag">Mammalian transfection</span><span class="tag">Aseptic cell culture</span>
+          <span class="tag">E. coli BL21(DE3)</span><span class="tag">E. coli Nissle 1917</span>
+          <span class="tag">S. cerevisiae</span><span class="tag">Cell-free expression</span>
+          <span class="tag">Recombinant secretion</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3>Purification &amp; Biophysics</h3>
+        <div class="tags">
+          <span class="tag">&Auml;KTA / FPLC</span><span class="tag">Ni-NTA affinity</span>
+          <span class="tag">Ion exchange</span><span class="tag">Size exclusion</span>
+          <span class="tag">BLI</span><span class="tag">DLS</span><span class="tag">SDS-PAGE</span>
+          <span class="tag">Jess / Western blot</span><span class="tag">Protein quantification</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3>Molecular &amp; Synthetic Biology</h3>
+        <div class="tags">
+          <span class="tag">Molecular cloning</span><span class="tag">Gibson Assembly</span>
+          <span class="tag">Golden Gate</span><span class="tag">Restriction cloning</span>
+          <span class="tag">Site-directed mutagenesis</span><span class="tag">Plasmid construction</span>
+          <span class="tag">CRISPR genome engineering</span><span class="tag">Genetic circuit design</span>
+          <span class="tag">PCR / qPCR / RT-PCR / ddPCR</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3>Bioanalytical &amp; Assay Development</h3>
+        <div class="tags">
+          <span class="tag">High-throughput ELISA</span><span class="tag">Flow cytometry</span>
+          <span class="tag">Antibody staining</span><span class="tag">Assay optimization</span>
+          <span class="tag">Assay acceptance criteria</span>
+          <span class="tag">Hamilton liquid handling</span><span class="tag">Plate-based assays</span>
+          <span class="tag">Biomarker analysis</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3>Analytical Chemistry</h3>
+        <div class="tags">
+          <span class="tag">HPLC</span><span class="tag">LC-MS</span><span class="tag">GC-MS</span>
+          <span class="tag">UV-Vis spectroscopy</span><span class="tag">Chromatographic analysis</span>
+          <span class="tag">Absorbance / fluorescence assays</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3>Programming &amp; Data</h3>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">Pandas</span>
+          <span class="tag">SciPy</span><span class="tag">Structural bioinformatics</span>
+          <span class="tag">Sequence analysis</span><span class="tag">Statistical analysis</span>
+          <span class="tag">GraphPad Prism</span><span class="tag">Data visualization</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3>Research &amp; Leadership</h3>
+        <div class="tags">
+          <span class="tag">Experimental design</span><span class="tag">Troubleshooting</span>
+          <span class="tag">ELN / SOP documentation</span><span class="tag">Cross-functional collaboration</span>
+          <span class="tag">Scientific writing</span><span class="tag">Technical presentations</span>
+          <span class="tag">Mentorship</span><span class="tag">Project planning</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="scene">
+  <div class="wrap">
+    <div class="contact-box reveal">
+      <span class="eyebrow" style="justify-content:center">Contact</span>
+      <h2>Let&rsquo;s talk about proteins</h2>
+      <p>
+        I am actively seeking <strong>postdoctoral positions</strong> and
+        <strong>industry scientist roles</strong> in protein and enzyme engineering,
+        computational protein design and biopharmaceutical R&amp;D. Collaborations and questions
+        about my work are equally welcome.
+      </p>
+      <div class="contact-links">
+        <a class="btn btn-primary" href="mailto:randyaryee5@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          randyaryee5@gmail.com
+        </a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/randy-aryee-074a88114/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.76-1.95C20.4 8.75 21 11.2 21 14.4V21h-4v-5.9c0-1.4-.03-3.2-2-3.2-2 0-2.3 1.5-2.3 3.1V21H9z"/></svg>
+          LinkedIn
+        </a>
+        <a class="btn btn-ghost" href="https://scholar.google.com/citations?user=w5K62CoAAAAJ&amp;hl=en" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 1.5 8.5 12 14l10.5-5.5z"/><path d="M5.5 11v5c0 1.7 2.9 3 6.5 3s6.5-1.3 6.5-3v-5"/></svg>
+          Google Scholar
+        </a>
+        <a class="btn btn-ghost" href="assets/Randy_Aryee_CV.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Academic CV
+        </a>
+        <a class="btn btn-ghost" href="assets/Randy_Aryee_Industry_Resume.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Industry r&eacute;sum&eacute;
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span>&copy; <span id="year">2026</span> Randy Aryee &middot; Ames, Iowa</span>
+    <span>Built with plain HTML, CSS and JavaScript.</span>
+    <a class="to-top" href="#top">Back to top &uarr;</a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

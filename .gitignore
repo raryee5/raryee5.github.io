@@ -1,0 +1,6 @@
+# Personal files that are not part of the website and must not be published
+WhatsApp Image*.jpeg
+Randy Aryee CV 2026.pdf
+
+# OS cruft
+.DS_Store

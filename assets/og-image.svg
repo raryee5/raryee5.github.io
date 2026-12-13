@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E9B9A"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#0B1120"/>
+  <g opacity=".35" stroke="url(#g)" stroke-width="3" fill="none">
+    <path d="M760 90c0 140 340 140 340 225s-340 140-340 225"/>
+    <path d="M1100 90c0 140-340 140-340 225s340 140 340 225"/>
+  </g>
+  <text x="80" y="290" font-family="Space Grotesk, sans-serif" font-size="78" font-weight="700" fill="#E8EDF5">Randy Aryee</text>
+  <text x="80" y="350" font-family="JetBrains Mono, monospace" font-size="27" fill="#2DD4BF">Protein Engineer / AI-Guided Design / Biotherapeutics</text>
+  <text x="80" y="408" font-family="Inter, sans-serif" font-size="24" fill="#A9B6CC">Chemical &amp; Biological Engineering, Iowa State University</text>
+</svg>
