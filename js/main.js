@@ -287,8 +287,10 @@
     if (!W || !H) return;
     ctx.clearRect(0, 0, W, H);
 
-    var scale = Math.min(W, H) * (W < 760 ? 0.21 : 0.26);
-    var cx = W < 900 ? W * 0.5 : W * 0.72;
+    // The canvas is hidden below 900px, so it only ever draws beside the
+    // text column, never behind it.
+    var scale = Math.min(W, H) * 0.26;
+    var cx = W * 0.72;
     // Scrolling lifts and spins the helix, so the hero feels connected
     // to the scenes below rather than sitting behind them.
     var cy = H * 0.5 - scrollY * 0.12;
@@ -352,7 +354,8 @@
 
   function loop() { t += 16; draw(); raf = requestAnimationFrame(loop); }
   function start() {
-    if (running || reduceMotion) return;
+    // Hidden on narrow screens by CSS; clientWidth is 0 then, so skip the loop.
+    if (running || reduceMotion || !canvas.clientWidth) return;
     running = true;
     raf = requestAnimationFrame(loop);
   }

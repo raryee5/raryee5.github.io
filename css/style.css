@@ -975,6 +975,19 @@ img { max-width: 100%; display: block; }
   .scene-dots { display: none; }
 }
 
+@media (max-width: 900px) {
+  /* Below 900px the hero goes single-column and is wall-to-wall text, so there is no empty space to
+     so there is no empty space to put line art in: wherever the helix sits it
+     crosses something. Line art behind text hurts legibility in a way a smooth
+     gradient never does, so the drawing is dropped here for a colour wash. */
+  #hero-canvas { display: none; }
+  .hero::after {
+    background:
+      radial-gradient(90% 44% at 78% 12%, var(--accent-soft) 0%, transparent 70%),
+      radial-gradient(85% 40% at 12% 92%, var(--violet-soft) 0%, transparent 72%);
+  }
+}
+
 @media (max-width: 600px) {
   body { font-size: 16px; }
   html { scroll-padding-top: 76px; }
