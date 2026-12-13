@@ -226,7 +226,6 @@
   if (!canvas || !canvas.getContext) return;
 
   var ctx = canvas.getContext('2d');
-  var portrait = document.querySelector('.hero-portrait');
   var W = 0, H = 0, dpr = 1;
   var running = false, raf = null, t = 0, scrollY = 0;
   var colors = {};
@@ -289,20 +288,10 @@
     ctx.clearRect(0, 0, W, H);
 
     // The canvas is hidden below 900px, so it only ever draws beside the
-    // text column, never behind it. It centres on the portrait and is
-    // sized to it, so it reads as turning around the photo.
+    // text column, never behind it.
     var scale = Math.min(W, H) * 0.2;
-    var cx = W * 0.72;
+    var cx = W * 0.74;
     var cy0 = H * 0.5;
-    if (portrait) {
-      var pr = portrait.getBoundingClientRect();
-      var cr = canvas.getBoundingClientRect();
-      if (pr.width) {
-        scale = pr.width * 0.68;
-        cx = pr.left - cr.left + pr.width / 2;
-        cy0 = pr.top - cr.top + pr.height / 2;
-      }
-    }
     // Scrolling lifts and spins the helix, so the hero feels connected
     // to the scenes below rather than sitting behind them.
     var cy = cy0 - scrollY * 0.12;

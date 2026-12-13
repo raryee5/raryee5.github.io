@@ -316,10 +316,12 @@ img { max-width: 100%; display: block; }
 .hero .wrap { position: relative; z-index: 2; }
 .hero-inner { max-width: 760px; }
 
+/* Round portrait between the status pill and the name, at every width. */
 .hero-portrait {
-  margin: 0;
+  width: clamp(124px, 10vw, 144px);
+  margin: 0 0 1.4rem;
   overflow: hidden;
-  border-radius: 28px;
+  border-radius: 50%;
   border: 1px solid var(--border);
   background: var(--surface-2);
   box-shadow: var(--shadow-lg);
@@ -328,29 +330,9 @@ img { max-width: 100%; display: block; }
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1;
   object-fit: cover;
-}
-
-/* Desktop: text on the left, portrait in its own column on the right with
-   the helix turning behind it. The meta row runs under both. */
-@media (min-width: 901px) {
-  .hero-inner {
-    max-width: none;
-    display: grid;
-    grid-template-columns: minmax(0, 700px) minmax(0, 1fr);
-    column-gap: clamp(2rem, 5vw, 5rem);
-  }
-  .hero-inner > * { grid-column: 1; }
-  .hero-inner > .status-pill { justify-self: start; }   /* grid items stretch by default */
-  .hero-inner > .hero-portrait {
-    grid-column: 2;
-    grid-row: 1 / span 5;
-    align-self: center;
-    justify-self: center;
-    width: min(100%, 300px);
-  }
-  .hero-inner > .hero-meta { grid-column: 1 / -1; }
+  object-position: 50% 18%;
 }
 
 .status-pill {
@@ -1052,12 +1034,6 @@ img { max-width: 100%; display: block; }
      crosses something. Line art behind text hurts legibility in a way a smooth
      gradient never does, so the drawing is dropped here for a colour wash. */
   #hero-canvas { display: none; }
-  .hero-portrait {
-    width: 132px;
-    border-radius: 50%;
-    margin-bottom: 1.3rem;
-  }
-  .hero-portrait img { aspect-ratio: 1; object-position: 50% 18%; }
   .hero::after {
     background:
       radial-gradient(90% 44% at 78% 12%, var(--accent-soft) 0%, transparent 70%),
