@@ -404,7 +404,12 @@ img { max-width: 100%; display: block; }
 .hero-meta div { min-width: 90px; }
 /* On desktop the meta row may run past the 760px text column so its four
    items stay on one line. */
-@media (min-width: 901px) { .hero-meta { width: max-content; max-width: 80vw; } }
+@media (min-width: 901px) {
+  .hero-meta { width: max-content; max-width: 80vw; }
+  .hero-inner > .status-pill { width: max-content; max-width: 80vw; }
+}
+.status-pill .nowrap { white-space: nowrap; }
+.status-pill .pill-sep { opacity: .45; }
 .hero-meta dt {
   font-family: var(--font-mono);
   font-size: .68rem;
