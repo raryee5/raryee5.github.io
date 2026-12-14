@@ -46,7 +46,7 @@ personal links, in case any of them ever change:
 
 ## The Structure scene
 
-Shows your rotating ribbon model, converted from
+Shows your rotating cartoon structure, converted from
 `~/Downloads/Ratullab image.gif` with ffmpeg.
 
 **Why it is video, not the GIF.** The original is 1558×1198, 200 frames,
