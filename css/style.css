@@ -222,6 +222,15 @@ img { max-width: 100%; display: block; }
   border-radius: 8px;
 }
 .nav-links a:hover { color: var(--text); background: var(--surface-2); }
+.nav-links a, .logo-text { white-space: nowrap; }
+/* Eight tabs are tight on small laptops: trim spacing and the logo subtitle
+   between 901px and 1100px rather than let labels wrap. */
+@media (min-width: 901px) and (max-width: 1100px) {
+  .nav-inner { gap: .6rem; }
+  .nav-links { gap: 0; }
+  .nav-links a { padding: .5rem .5rem; font-size: .84rem; }
+  .logo-text small { display: none; }
+}
 .nav-links a.active { color: var(--accent); }
 .nav-links a.active::after {
   content: "";
