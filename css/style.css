@@ -402,6 +402,9 @@ img { max-width: 100%; display: block; }
   border-top: 1px solid var(--border);
 }
 .hero-meta div { min-width: 90px; }
+/* On desktop the meta row may run past the 760px text column so its four
+   items stay on one line. */
+@media (min-width: 901px) { .hero-meta { width: max-content; max-width: 80vw; } }
 .hero-meta dt {
   font-family: var(--font-mono);
   font-size: .68rem;
