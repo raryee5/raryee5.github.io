@@ -27,27 +27,16 @@
     });
   }
 
-  /* ---------- Mobile nav ---------- */
-  var navToggle = document.getElementById('nav-toggle');
-  var navLinks  = document.getElementById('nav-links');
+  /* ---------- Mobile nav tabs ---------- */
+  // Below 900px the nav links are a sideways-scrolling tab strip. When the
+  // active tab changes, slide the strip so that tab is in view. Only the
+  // strip scrolls (scrollIntoView would also scroll the page).
+  var navLinks = document.getElementById('nav-links');
 
-  function closeNav() {
-    if (!navLinks) return;
-    navLinks.classList.remove('open');
-    if (navToggle) navToggle.setAttribute('aria-expanded', 'false');
-  }
-
-  if (navToggle && navLinks) {
-    navToggle.addEventListener('click', function () {
-      var open = navLinks.classList.toggle('open');
-      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-    navLinks.addEventListener('click', function (e) {
-      if (e.target.tagName === 'A') closeNav();
-    });
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') closeNav();
-    });
+  function revealTab(a) {
+    if (!navLinks || navLinks.scrollWidth <= navLinks.clientWidth) return;
+    var left = a.offsetLeft - (navLinks.clientWidth - a.offsetWidth) / 2;
+    navLinks.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
   }
 
   /* ---------- Placeholder links ---------- */
@@ -111,7 +100,9 @@
     var navTarget = scene.getAttribute('data-nav') || '#' + id;
     if (navAs.some(function (a) { return a.getAttribute('href') === navTarget; })) {
       navAs.forEach(function (a) {
-        a.classList.toggle('active', a.getAttribute('href') === navTarget);
+        var on = a.getAttribute('href') === navTarget;
+        a.classList.toggle('active', on);
+        if (on) revealTab(a);
       });
     }
   }

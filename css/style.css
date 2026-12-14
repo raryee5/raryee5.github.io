@@ -253,7 +253,6 @@ img { max-width: 100%; display: block; }
 [data-theme="dark"] .icon-moon { display: block; }
 .icon-sun { display: block; }
 
-.nav-toggle { display: none; }
 
 /* ---------- Buttons ---------- */
 .btn {
@@ -1005,25 +1004,39 @@ img { max-width: 100%; display: block; }
   .two-col { grid-template-columns: 1fr; }
   .stats { grid-template-columns: repeat(2, 1fr); }
 
-  .nav-toggle { display: grid; }
+  /* Tabs instead of a menu button: the links drop to a second row under the
+     logo and scroll sideways. The active tab is kept in view by main.js. */
+  .nav-inner { flex-wrap: wrap; height: auto; padding-top: .7rem; row-gap: .35rem; }
   .nav-links {
-    position: fixed;
-    inset: 68px 0 auto 0;
-    flex-direction: column;
-    align-items: stretch;
-    gap: .2rem;
-    padding: 1rem clamp(1.1rem, 4vw, 2rem) 1.4rem;
-    background: var(--bg);
-    border-bottom: 1px solid var(--border);
-    box-shadow: var(--shadow-lg);
-    transform: translateY(-120%);
-    opacity: 0;
-    pointer-events: none;
-    transition: transform .34s var(--ease), opacity .24s var(--ease);
+    order: 3;
+    flex: 1 0 100%;
+    position: relative;   /* offsetParent for main.js tab centring */
+    gap: .25rem;
+    margin: 0 calc(-1 * clamp(1.1rem, 4vw, 2rem));
+    padding: 0 clamp(1.1rem, 4vw, 2rem) .45rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    scroll-behavior: smooth;
+    mask-image: linear-gradient(90deg, transparent 0, #000 1.1rem, #000 calc(100% - 1.6rem), transparent 100%);
   }
-  .nav-links.open { transform: none; opacity: 1; pointer-events: auto; }
-  .nav-links a { padding: .75rem .8rem; font-size: .95rem; }
-  .nav-links a.active::after { left: .8rem; transform: none; bottom: 50%; width: 3px; height: 16px; translate: 0 50%; }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a {
+    flex: none;
+    padding: .42rem .85rem;
+    font-size: .86rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+  }
+  .nav-links a.active {
+    color: #fff;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    border-color: transparent;
+  }
+  .nav-links a.active::after { display: none; }
+  /* the header is taller now, so push scene content down to clear it */
+  .scene { padding-top: clamp(8.5rem, 15vh, 10rem); }
   .nav-cv { display: none; }
   .scene-dots { display: none; }
 }
