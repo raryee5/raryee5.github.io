@@ -773,6 +773,19 @@ img { max-width: 100%; display: block; }
 .pub-link { font-size: .82rem; font-family: var(--font-mono); }
 
 /* ---------- Talks & memberships ---------- */
+.talks-portrait {
+  width: clamp(180px, 22vw, 280px);
+  margin: 0 auto 2.2rem;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  box-shadow: var(--shadow-lg);
+}
+.talks-portrait img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+/* On one column the talks come first; a large photo there would just
+   push Memberships away, so it shrinks. */
+@media (max-width: 900px) { .talks-portrait { width: 160px; margin-top: 1rem; } }
 .two-col {
   display: grid;
   grid-template-columns: 1.35fr 1fr;
